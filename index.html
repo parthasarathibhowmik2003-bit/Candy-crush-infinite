@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Infinite Color Crush</title><link rel="stylesheet" href="css/style.css"></head>
+<body><main id="app">
+<header><h1>INFINITE COLOR CRUSH</h1><button id="bMenu">Menu</button></header>
+<section id="hud">
+<div id="scoreBox"><span class="lb">Score</span><b id="score">0</b></div>
+<div><span class="lb">Best</span><b id="best">0</b></div>
+<div><span class="lb">Combo</span><b id="combo">×1</b></div>
+<div><span class="lb">Time</span><b id="time">0:00</b></div>
+<div><span class="lb">Level</span><b id="lvl">1</b></div></section>
+<div id="stage"><canvas id="board"></canvas><div id="banner"></div></div>
+<nav id="powers"></nav><p id="tip">Swap neighbouring gems to match three or more.</p>
+<div id="menu" hidden><div class="card"><h2>Paused</h2>
+<button id="bResume">Resume</button><button id="bRestart">Restart run</button>
+<button id="bSfx"></button><button id="bMus"></button><button id="bRM"></button>
+<details><summary>How to play</summary><p>Swap adjacent gems (drag, tap two, or arrow keys + Space). Match 3+. Match 4 makes a Lightning gem (+ mark), 5+ makes a Rainbow gem (ring). Stone blocks break when a match touches them; ice needs hits before the gem can move. There is no game over: if no moves remain the board reshuffles. Earn power-ups from big cascades and milestones.</p></details>
+<p id="stats"></p></div></div>
+</main>
+<script src="js/score.js"></script><script src="js/save.js"></script><script src="js/audio.js"></script><script src="js/game.js"></script>
+</body></html>
