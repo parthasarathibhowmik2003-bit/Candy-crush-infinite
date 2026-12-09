@@ -1,3 +1,5 @@
+direct link: https://profound-empanada-158bc1.netlify.app/
+
 # Infinite Color Crush
 Endless match-3 in plain HTML/CSS/JS. No build step, no backend, works offline.
 
